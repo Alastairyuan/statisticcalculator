@@ -1,0 +1,17 @@
+/Users/yuanqianhao/MyCSharp/statisticcalculator/bin/Debug/net9.0/statisticcalculator
+/Users/yuanqianhao/MyCSharp/statisticcalculator/bin/Debug/net9.0/statisticcalculator.deps.json
+/Users/yuanqianhao/MyCSharp/statisticcalculator/bin/Debug/net9.0/statisticcalculator.runtimeconfig.json
+/Users/yuanqianhao/MyCSharp/statisticcalculator/bin/Debug/net9.0/statisticcalculator.dll
+/Users/yuanqianhao/MyCSharp/statisticcalculator/bin/Debug/net9.0/statisticcalculator.pdb
+/Users/yuanqianhao/MyCSharp/statisticcalculator/bin/Debug/net9.0/SplashKitSDK.dll
+/Users/yuanqianhao/MyCSharp/statisticcalculator/obj/Debug/net9.0/statisticcalculator.csproj.AssemblyReference.cache
+/Users/yuanqianhao/MyCSharp/statisticcalculator/obj/Debug/net9.0/statisticcalculator.GeneratedMSBuildEditorConfig.editorconfig
+/Users/yuanqianhao/MyCSharp/statisticcalculator/obj/Debug/net9.0/statisticcalculator.AssemblyInfoInputs.cache
+/Users/yuanqianhao/MyCSharp/statisticcalculator/obj/Debug/net9.0/statisticcalculator.AssemblyInfo.cs
+/Users/yuanqianhao/MyCSharp/statisticcalculator/obj/Debug/net9.0/statisticcalculator.csproj.CoreCompileInputs.cache
+/Users/yuanqianhao/MyCSharp/statisticcalculator/obj/Debug/net9.0/statisti.C9856728.Up2Date
+/Users/yuanqianhao/MyCSharp/statisticcalculator/obj/Debug/net9.0/statisticcalculator.dll
+/Users/yuanqianhao/MyCSharp/statisticcalculator/obj/Debug/net9.0/refint/statisticcalculator.dll
+/Users/yuanqianhao/MyCSharp/statisticcalculator/obj/Debug/net9.0/statisticcalculator.pdb
+/Users/yuanqianhao/MyCSharp/statisticcalculator/obj/Debug/net9.0/statisticcalculator.genruntimeconfig.cache
+/Users/yuanqianhao/MyCSharp/statisticcalculator/obj/Debug/net9.0/ref/statisticcalculator.dll
