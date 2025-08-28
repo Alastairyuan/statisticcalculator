@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("statisticcalculator")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f752e86b7836c9a555bc34821ea3e68303e6cd25")]
 [assembly: System.Reflection.AssemblyProductAttribute("statisticcalculator")]
 [assembly: System.Reflection.AssemblyTitleAttribute("statisticcalculator")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

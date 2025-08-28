@@ -15,3 +15,4 @@
 /Users/yuanqianhao/MyCSharp/statisticcalculator/obj/Debug/net9.0/statisticcalculator.pdb
 /Users/yuanqianhao/MyCSharp/statisticcalculator/obj/Debug/net9.0/statisticcalculator.genruntimeconfig.cache
 /Users/yuanqianhao/MyCSharp/statisticcalculator/obj/Debug/net9.0/ref/statisticcalculator.dll
+/Users/yuanqianhao/MyCSharp/statisticcalculator/obj/Debug/net9.0/statisticcalculator.sourcelink.json
